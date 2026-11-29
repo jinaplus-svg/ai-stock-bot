@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:03:57.837476+09:00",
+  "updated_at": "2026-11-29T19:13:43.353712+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,13 +52,6 @@
   ],
   "youtube": [
     {
-      "title": "왜 간절할수록 더 멀어질까? 결핍의 파동을 멈추고 원하는 것을 삶에 채우는 법",
-      "video_id": "MYBHlh_vT0U",
-      "published_kst": "11/29 05:39",
-      "views": 12,
-      "privacy": "public"
-    },
-    {
       "title": "간절할수록 멀어지는 이유",
       "video_id": "dGsXG-BXdok",
       "published_kst": "11/29 05:36",
@@ -66,24 +59,31 @@
       "privacy": "public"
     },
     {
-      "title": "10대 소녀들 188% 급증, 폰을 쥐고 살면 생기는 일 #shorts",
-      "video_id": "3FACR-dxFXg",
-      "published_kst": "11/28 19:05",
-      "views": 458,
-      "privacy": "public"
-    },
-    {
-      "title": "-50% 찍혀도 손절 못 하는 사람들의 소름 돋는 뇌 과학",
-      "video_id": "bryusuQHbWc",
-      "published_kst": "11/28 04:31",
-      "views": 1008,
-      "privacy": "public"
-    },
-    {
       "title": "물려도 못 파는 사람들의 심리 — 손실 회피와 처분 효과의 덫",
       "video_id": "6zOb4xywSHI",
       "published_kst": "11/28 04:31",
       "views": 7,
+      "privacy": "public"
+    },
+    {
+      "title": "4만 달러 빚에서 50만 달러로: 밖으로 자랑하지 않고 내면의 주파수를 10배로 증폭시키는 부의 양자역학",
+      "video_id": "0n6DkzrjJRQ",
+      "published_kst": "11/27 05:38",
+      "views": 50,
+      "privacy": "public"
+    },
+    {
+      "title": "왜 간절할수록 더 멀어질까? 결핍의 파동을 멈추고 원하는 것을 삶에 채우는 법",
+      "video_id": "MYBHlh_vT0U",
+      "published_kst": "11/29 05:39",
+      "views": 12,
+      "privacy": "public"
+    },
+    {
+      "title": "의대생은 왜 유급 통보를 받고 숨어버렸을까?#shorts",
+      "video_id": "Kro3B89PRQQ",
+      "published_kst": "11/29 19:07",
+      "views": 0,
       "privacy": "public"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:03:48.834824+09:00",
+  "updated_at": "2026-11-30T19:13:44.181495+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "24가지 잼을 본 사람들은 왜 지갑을 닫았을까? #shorts",
+      "video_id": "MaY1CY2fMms",
+      "published_kst": "11/30 19:06",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "시간은 왜 한 방향으로만 흐를까 — 엔트로피와 우주의 비가역성",
       "video_id": "hky5PMApqt4",
       "published_kst": "11/30 04:28",
@@ -77,13 +84,6 @@
       "video_id": "MYBHlh_vT0U",
       "published_kst": "11/29 05:39",
       "views": 33,
-      "privacy": "public"
-    },
-    {
-      "title": "간절할수록 멀어지는 이유",
-      "video_id": "dGsXG-BXdok",
-      "published_kst": "11/29 05:36",
-      "views": 951,
       "privacy": "public"
     }
   ],

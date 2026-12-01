@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:03:46.234269+09:00",
+  "updated_at": "2026-12-01T19:13:43.703897+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "일을 한꺼번에 처리하던 사람들은 왜 바보가 되었을까? #shorts",
+      "video_id": "45ohPBVjkUY",
+      "published_kst": "12/01 19:06",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "24가지 잼을 본 사람들은 왜 지갑을 닫았을까? #shorts",
       "video_id": "MaY1CY2fMms",
       "published_kst": "11/30 19:06",
@@ -77,13 +84,6 @@
       "video_id": "Kro3B89PRQQ",
       "published_kst": "11/29 19:07",
       "views": 1077,
-      "privacy": "public"
-    },
-    {
-      "title": "왜 간절할수록 더 멀어질까? 결핍의 파동을 멈추고 원하는 것을 삶에 채우는 법",
-      "video_id": "MYBHlh_vT0U",
-      "published_kst": "11/29 05:39",
-      "views": 36,
       "privacy": "public"
     }
   ],

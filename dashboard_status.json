@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:23:43.496521+09:00",
+  "updated_at": "2026-12-02T04:33:42.970255+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,17 +52,31 @@
   ],
   "youtube": [
     {
+      "title": "밤마다 잠 못 드는 진짜 이유, 아침 10분에 결정됩니다",
+      "video_id": "WqFeegGX3XM",
+      "published_kst": "12/02 04:29",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
+      "title": "아침 10분의 햇볕이 밤의 수면을 결정한다 — 생체 시계와 멜라토닌 리셋의 과학",
+      "video_id": "uHmBT0tZVtc",
+      "published_kst": "12/02 04:28",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "일을 한꺼번에 처리하던 사람들은 왜 바보가 되었을까? #shorts",
       "video_id": "45ohPBVjkUY",
       "published_kst": "12/01 19:06",
-      "views": 250,
+      "views": 251,
       "privacy": "public"
     },
     {
       "title": "24가지 잼을 본 사람들은 왜 지갑을 닫았을까? #shorts",
       "video_id": "MaY1CY2fMms",
       "published_kst": "11/30 19:06",
-      "views": 405,
+      "views": 399,
       "privacy": "public"
     },
     {
@@ -70,20 +84,6 @@
       "video_id": "hky5PMApqt4",
       "published_kst": "11/30 04:28",
       "views": 46,
-      "privacy": "public"
-    },
-    {
-      "title": "우리가 절대 과거로 갈 수 없는 소름 돋는 과학적 이유",
-      "video_id": "n1y8dqbLnSQ",
-      "published_kst": "11/30 04:29",
-      "views": 1019,
-      "privacy": "public"
-    },
-    {
-      "title": "의대생은 왜 유급 통보를 받고 숨어버렸을까?#shorts",
-      "video_id": "Kro3B89PRQQ",
-      "published_kst": "11/29 19:07",
-      "views": 1077,
       "privacy": "public"
     }
   ],

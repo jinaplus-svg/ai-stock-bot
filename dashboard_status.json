@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:03:43.980664+09:00",
+  "updated_at": "2026-12-02T19:13:43.463632+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "이 년 계획이 팔 년 걸린 진짜 이유 #shorts",
+      "video_id": "QG_RB5KlqRA",
+      "published_kst": "12/02 19:10",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "밤마다 잠 못 드는 진짜 이유, 아침 10분에 결정됩니다",
       "video_id": "WqFeegGX3XM",
       "published_kst": "12/02 04:29",
@@ -69,7 +76,7 @@
       "title": "일을 한꺼번에 처리하던 사람들은 왜 바보가 되었을까? #shorts",
       "video_id": "45ohPBVjkUY",
       "published_kst": "12/01 19:06",
-      "views": 438,
+      "views": 466,
       "privacy": "public"
     },
     {
@@ -77,13 +84,6 @@
       "video_id": "MaY1CY2fMms",
       "published_kst": "11/30 19:06",
       "views": 503,
-      "privacy": "public"
-    },
-    {
-      "title": "시간은 왜 한 방향으로만 흐를까 — 엔트로피와 우주의 비가역성",
-      "video_id": "hky5PMApqt4",
-      "published_kst": "11/30 04:28",
-      "views": 47,
       "privacy": "public"
     }
   ],

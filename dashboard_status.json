@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:53:43.546290+09:00",
+  "updated_at": "2026-12-02T17:03:43.469161+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,7 +52,39 @@
   ],
   "youtube": [
     {
-      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
+      "title": "밤마다 잠 못 드는 진짜 이유, 아침 10분에 결정됩니다",
+      "video_id": "WqFeegGX3XM",
+      "published_kst": "12/02 04:29",
+      "views": 733,
+      "privacy": "public"
+    },
+    {
+      "title": "아침 10분의 햇볕이 밤의 수면을 결정한다 — 생체 시계와 멜라토닌 리셋의 과학",
+      "video_id": "uHmBT0tZVtc",
+      "published_kst": "12/02 04:28",
+      "views": 8,
+      "privacy": "public"
+    },
+    {
+      "title": "일을 한꺼번에 처리하던 사람들은 왜 바보가 되었을까? #shorts",
+      "video_id": "45ohPBVjkUY",
+      "published_kst": "12/01 19:06",
+      "views": 438,
+      "privacy": "public"
+    },
+    {
+      "title": "24가지 잼을 본 사람들은 왜 지갑을 닫았을까? #shorts",
+      "video_id": "MaY1CY2fMms",
+      "published_kst": "11/30 19:06",
+      "views": 487,
+      "privacy": "public"
+    },
+    {
+      "title": "시간은 왜 한 방향으로만 흐를까 — 엔트로피와 우주의 비가역성",
+      "video_id": "hky5PMApqt4",
+      "published_kst": "11/30 04:28",
+      "views": 47,
+      "privacy": "public"
     }
   ],
   "bots": {

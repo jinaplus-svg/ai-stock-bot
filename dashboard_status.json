@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:43:44.881662+09:00",
+  "updated_at": "2026-12-03T09:53:45.474518+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,7 +52,39 @@
   ],
   "youtube": [
     {
-      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
+      "title": "이 년 계획이 팔 년 걸린 진짜 이유 #shorts",
+      "video_id": "QG_RB5KlqRA",
+      "published_kst": "12/02 19:10",
+      "views": 52,
+      "privacy": "public"
+    },
+    {
+      "title": "밤마다 잠 못 드는 진짜 이유, 아침 10분에 결정됩니다",
+      "video_id": "WqFeegGX3XM",
+      "published_kst": "12/02 04:29",
+      "views": 964,
+      "privacy": "public"
+    },
+    {
+      "title": "아침 10분의 햇볕이 밤의 수면을 결정한다 — 생체 시계와 멜라토닌 리셋의 과학",
+      "video_id": "uHmBT0tZVtc",
+      "published_kst": "12/02 04:28",
+      "views": 9,
+      "privacy": "public"
+    },
+    {
+      "title": "일을 한꺼번에 처리하던 사람들은 왜 바보가 되었을까? #shorts",
+      "video_id": "45ohPBVjkUY",
+      "published_kst": "12/01 19:06",
+      "views": 694,
+      "privacy": "public"
+    },
+    {
+      "title": "24가지 잼을 본 사람들은 왜 지갑을 닫았을까? #shorts",
+      "video_id": "MaY1CY2fMms",
+      "published_kst": "11/30 19:06",
+      "views": 515,
+      "privacy": "public"
     }
   ],
   "bots": {

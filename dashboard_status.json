@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T00:23:43.209960+09:00",
+  "updated_at": "2026-12-04T00:33:42.992205+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -62,7 +62,7 @@
       "title": "밤마다 잠 못 드는 진짜 이유, 아침 10분에 결정됩니다",
       "video_id": "WqFeegGX3XM",
       "published_kst": "12/02 04:29",
-      "views": 964,
+      "views": 1003,
       "privacy": "public"
     },
     {
@@ -105,7 +105,7 @@
       "positions": []
     },
     "binance": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "daily_pnl": 0.0,
       "cumulative_pnl": 12.852799417647088,
       "trade_count_today": 0,

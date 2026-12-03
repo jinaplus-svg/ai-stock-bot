@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:13:43.110929+09:00",
+  "updated_at": "2026-12-04T04:23:43.190519+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "왜 개미들은 항상 최고점에서 사고 최저점에서 던질까? (충격주의)",
+      "video_id": "I2OHxc5AJTo",
+      "published_kst": "12/04 04:14",
+      "views": 76,
+      "privacy": "public"
+    },
+    {
       "title": "폭락장에 전량 매도하고 상투에 뛰어드는 이유: 편향과 FOMO의 파멸 사이클",
       "video_id": "-KqU-ZdeUGc",
       "published_kst": "12/04 04:13",
@@ -69,7 +76,7 @@
       "title": "밤마다 잠 못 드는 진짜 이유, 아침 10분에 결정됩니다",
       "video_id": "WqFeegGX3XM",
       "published_kst": "12/02 04:29",
-      "views": 966,
+      "views": 1005,
       "privacy": "public"
     },
     {
@@ -77,13 +84,6 @@
       "video_id": "uHmBT0tZVtc",
       "published_kst": "12/02 04:28",
       "views": 11,
-      "privacy": "public"
-    },
-    {
-      "title": "일을 한꺼번에 처리하던 사람들은 왜 바보가 되었을까? #shorts",
-      "video_id": "45ohPBVjkUY",
-      "published_kst": "12/01 19:06",
-      "views": 814,
       "privacy": "public"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:33:44.237370+09:00",
+  "updated_at": "2026-12-04T09:43:44.522394+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,39 +52,7 @@
   ],
   "youtube": [
     {
-      "title": "왜 개미들은 항상 최고점에서 사고 최저점에서 던질까? (충격주의)",
-      "video_id": "I2OHxc5AJTo",
-      "published_kst": "12/04 04:14",
-      "views": 544,
-      "privacy": "public"
-    },
-    {
-      "title": "폭락장에 전량 매도하고 상투에 뛰어드는 이유: 편향과 FOMO의 파멸 사이클",
-      "video_id": "-KqU-ZdeUGc",
-      "published_kst": "12/04 04:13",
-      "views": 4,
-      "privacy": "public"
-    },
-    {
-      "title": "이 년 계획이 팔 년 걸린 진짜 이유 #shorts",
-      "video_id": "QG_RB5KlqRA",
-      "published_kst": "12/02 19:10",
-      "views": 67,
-      "privacy": "public"
-    },
-    {
-      "title": "밤마다 잠 못 드는 진짜 이유, 아침 10분에 결정됩니다",
-      "video_id": "WqFeegGX3XM",
-      "published_kst": "12/02 04:29",
-      "views": 1005,
-      "privacy": "public"
-    },
-    {
-      "title": "아침 10분의 햇볕이 밤의 수면을 결정한다 — 생체 시계와 멜라토닌 리셋의 과학",
-      "video_id": "uHmBT0tZVtc",
-      "published_kst": "12/02 04:28",
-      "views": 11,
-      "privacy": "public"
+      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
     }
   ],
   "bots": {

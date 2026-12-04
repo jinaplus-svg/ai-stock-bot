@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:43:43.098020+09:00",
+  "updated_at": "2026-12-05T03:53:43.212193+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,17 +52,10 @@
   ],
   "youtube": [
     {
-      "title": "이 년 계획이 팔 년 걸린 진짜 이유 #shorts",
-      "video_id": "QG_RB5KlqRA",
-      "published_kst": "12/02 19:10",
-      "views": 85,
-      "privacy": "public"
-    },
-    {
-      "title": "아침 10분의 햇볕이 밤의 수면을 결정한다 — 생체 시계와 멜라토닌 리셋의 과학",
-      "video_id": "uHmBT0tZVtc",
-      "published_kst": "12/02 04:28",
-      "views": 11,
+      "title": "당신이 화를 참지 못하는 진짜 이유 #shorts",
+      "video_id": "c9UmdlYN6cQ",
+      "published_kst": "12/04 19:08",
+      "views": 99,
       "privacy": "public"
     },
     {
@@ -73,17 +66,24 @@
       "privacy": "public"
     },
     {
+      "title": "폭락장에 전량 매도하고 상투에 뛰어드는 이유: 편향과 FOMO의 파멸 사이클",
+      "video_id": "-KqU-ZdeUGc",
+      "published_kst": "12/04 04:13",
+      "views": 33,
+      "privacy": "public"
+    },
+    {
+      "title": "이 년 계획이 팔 년 걸린 진짜 이유 #shorts",
+      "video_id": "QG_RB5KlqRA",
+      "published_kst": "12/02 19:10",
+      "views": 85,
+      "privacy": "public"
+    },
+    {
       "title": "밤마다 잠 못 드는 진짜 이유, 아침 10분에 결정됩니다",
       "video_id": "WqFeegGX3XM",
       "published_kst": "12/02 04:29",
       "views": 1005,
-      "privacy": "public"
-    },
-    {
-      "title": "당신이 화를 참지 못하는 진짜 이유 #shorts",
-      "video_id": "c9UmdlYN6cQ",
-      "published_kst": "12/04 19:08",
-      "views": 99,
       "privacy": "public"
     }
   ],

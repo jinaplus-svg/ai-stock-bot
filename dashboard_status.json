@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:03:43.714745+09:00",
+  "updated_at": "2026-12-05T19:13:43.997143+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "복수심으로 세계 최고의 밴드를 만든 남자가 비참해진 이유 #생각의파동 #shorts",
+      "video_id": "t2AFPciIQyc",
+      "published_kst": "12/05 19:09",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "알겠다와 헤어지다가 같은 말이라고? | 와카리마시타와 고멘나사이에 숨은 마음",
       "video_id": "dF9puIiL33Y",
       "published_kst": "12/05 16:54",
@@ -77,13 +84,6 @@
       "video_id": "-KqU-ZdeUGc",
       "published_kst": "12/04 04:13",
       "views": 48,
-      "privacy": "public"
-    },
-    {
-      "title": "이 년 계획이 팔 년 걸린 진짜 이유 #shorts",
-      "video_id": "QG_RB5KlqRA",
-      "published_kst": "12/02 19:10",
-      "views": 85,
       "privacy": "public"
     }
   ],

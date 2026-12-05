@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:03:44.330696+09:00",
+  "updated_at": "2026-12-06T04:13:43.860549+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,20 @@
   ],
   "youtube": [
     {
+      "title": "사면 떨어지고 팔면 오르는 사람들의 소름 돋는 공통점",
+      "video_id": "RnjVOBTJWVc",
+      "published_kst": "12/06 04:13",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
+      "title": "내가 사면 떨어지고 팔면 오르는 과학적 이유 — 뇌가 파놓은 매매 함정",
+      "video_id": "ssVV3VJpKpU",
+      "published_kst": "12/06 04:12",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "복수심으로 세계 최고의 밴드를 만든 남자가 비참해진 이유 #생각의파동 #shorts",
       "video_id": "t2AFPciIQyc",
       "published_kst": "12/05 19:09",
@@ -70,20 +84,6 @@
       "video_id": "c9UmdlYN6cQ",
       "published_kst": "12/04 19:08",
       "views": 1021,
-      "privacy": "public"
-    },
-    {
-      "title": "왜 개미들은 항상 최고점에서 사고 최저점에서 던질까? (충격주의)",
-      "video_id": "I2OHxc5AJTo",
-      "published_kst": "12/04 04:14",
-      "views": 997,
-      "privacy": "public"
-    },
-    {
-      "title": "폭락장에 전량 매도하고 상투에 뛰어드는 이유: 편향과 FOMO의 파멸 사이클",
-      "video_id": "-KqU-ZdeUGc",
-      "published_kst": "12/04 04:13",
-      "views": 50,
       "privacy": "public"
     }
   ],

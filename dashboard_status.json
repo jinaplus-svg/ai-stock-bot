@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:43:43.784862+09:00",
+  "updated_at": "2026-12-06T10:53:46.107051+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,7 +52,39 @@
   ],
   "youtube": [
     {
-      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
+      "title": "사면 떨어지고 팔면 오르는 사람들의 소름 돋는 공통점",
+      "video_id": "RnjVOBTJWVc",
+      "published_kst": "12/06 04:13",
+      "views": 4,
+      "privacy": "public"
+    },
+    {
+      "title": "내가 사면 떨어지고 팔면 오르는 과학적 이유 — 뇌가 파놓은 매매 함정",
+      "video_id": "ssVV3VJpKpU",
+      "published_kst": "12/06 04:12",
+      "views": 8,
+      "privacy": "public"
+    },
+    {
+      "title": "복수심으로 세계 최고의 밴드를 만든 남자가 비참해진 이유 #생각의파동 #shorts",
+      "video_id": "t2AFPciIQyc",
+      "published_kst": "12/05 19:09",
+      "views": 232,
+      "privacy": "public"
+    },
+    {
+      "title": "알겠다와 헤어지다가 같은 말이라고? | 와카리마시타와 고멘나사이에 숨은 마음",
+      "video_id": "dF9puIiL33Y",
+      "published_kst": "12/05 16:54",
+      "views": 4,
+      "privacy": "public"
+    },
+    {
+      "title": "당신이 화를 참지 못하는 진짜 이유 #shorts",
+      "video_id": "c9UmdlYN6cQ",
+      "published_kst": "12/04 19:08",
+      "views": 1021,
+      "privacy": "public"
     }
   ],
   "bots": {

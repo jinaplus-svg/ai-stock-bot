@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-11-30T07:13:48.266556+09:00",
-    "total_value_krw": 4417433,
-    "cash_krw": 4417433.0,
-    "stock_value_krw": 0,
-    "cum_pnl_toss30": 0.0,
-    "cum_pnl_toss1min": -56283.0,
-    "cum_pnl_binance_usdt": 12.852799417647088
-  },
-  {
     "ts": "2026-11-30T07:23:50.823529+09:00",
     "total_value_krw": 4417433,
     "cash_krw": 4417433.0,
@@ -8992,6 +8983,15 @@
   },
   {
     "ts": "2026-12-07T06:03:43.924061+09:00",
+    "total_value_krw": 6769461,
+    "cash_krw": 6769461.0,
+    "stock_value_krw": 0,
+    "cum_pnl_toss30": 0.0,
+    "cum_pnl_toss1min": -56283.0,
+    "cum_pnl_binance_usdt": 12.852799417647088
+  },
+  {
+    "ts": "2026-12-07T06:13:43.544148+09:00",
     "total_value_krw": 6769461,
     "cash_krw": 6769461.0,
     "stock_value_krw": 0,

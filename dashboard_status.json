@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:33:43.989713+09:00",
+  "updated_at": "2026-12-07T05:43:46.154741+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,20 @@
   ],
   "youtube": [
     {
+      "title": "불안과 과거의 굴레에서 벗어나는 법: 양자역학 관측자 효과와 10분 이완 명상",
+      "video_id": "CrAacGgvSQQ",
+      "published_kst": "12/07 05:41",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
+      "title": "관측하기 전엔 존재하지 않는다",
+      "video_id": "MVW3I20IYsU",
+      "published_kst": "12/07 05:37",
+      "views": 27,
+      "privacy": "public"
+    },
+    {
       "title": "사면 떨어지고 팔면 오르는 사람들의 소름 돋는 공통점",
       "video_id": "RnjVOBTJWVc",
       "published_kst": "12/06 04:13",
@@ -70,20 +84,6 @@
       "video_id": "t2AFPciIQyc",
       "published_kst": "12/05 19:09",
       "views": 415,
-      "privacy": "public"
-    },
-    {
-      "title": "알겠다와 헤어지다가 같은 말이라고? | 와카리마시타와 고멘나사이에 숨은 마음",
-      "video_id": "dF9puIiL33Y",
-      "published_kst": "12/05 16:54",
-      "views": 13,
-      "privacy": "public"
-    },
-    {
-      "title": "당신이 화를 참지 못하는 진짜 이유 #shorts",
-      "video_id": "c9UmdlYN6cQ",
-      "published_kst": "12/04 19:08",
-      "views": 1021,
       "privacy": "public"
     }
   ],

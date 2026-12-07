@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:03:53.556102+09:00",
+  "updated_at": "2026-12-07T19:13:45.677748+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "지친 직원들 앞에 데려온 한 사람의 정체 #shorts",
+      "video_id": "8ZPHqK8aaaY",
+      "published_kst": "12/07 19:12",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "불안과 과거의 굴레에서 벗어나는 법: 양자역학 관측자 효과와 10분 이완 명상",
       "video_id": "CrAacGgvSQQ",
       "published_kst": "12/07 05:41",
@@ -77,13 +84,6 @@
       "video_id": "ssVV3VJpKpU",
       "published_kst": "12/06 04:12",
       "views": 94,
-      "privacy": "public"
-    },
-    {
-      "title": "복수심으로 세계 최고의 밴드를 만든 남자가 비참해진 이유 #생각의파동 #shorts",
-      "video_id": "t2AFPciIQyc",
-      "published_kst": "12/05 19:09",
-      "views": 447,
       "privacy": "public"
     }
   ],

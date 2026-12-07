@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T09:13:45.422952+09:00",
+  "updated_at": "2026-12-07T09:23:45.622454+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,39 +52,7 @@
   ],
   "youtube": [
     {
-      "title": "불안과 과거의 굴레에서 벗어나는 법: 양자역학 관측자 효과와 10분 이완 명상",
-      "video_id": "CrAacGgvSQQ",
-      "published_kst": "12/07 05:41",
-      "views": 0,
-      "privacy": "public"
-    },
-    {
-      "title": "관측하기 전엔 존재하지 않는다",
-      "video_id": "MVW3I20IYsU",
-      "published_kst": "12/07 05:37",
-      "views": 999,
-      "privacy": "public"
-    },
-    {
-      "title": "사면 떨어지고 팔면 오르는 사람들의 소름 돋는 공통점",
-      "video_id": "RnjVOBTJWVc",
-      "published_kst": "12/06 04:13",
-      "views": 13,
-      "privacy": "public"
-    },
-    {
-      "title": "내가 사면 떨어지고 팔면 오르는 과학적 이유 — 뇌가 파놓은 매매 함정",
-      "video_id": "ssVV3VJpKpU",
-      "published_kst": "12/06 04:12",
-      "views": 69,
-      "privacy": "public"
-    },
-    {
-      "title": "복수심으로 세계 최고의 밴드를 만든 남자가 비참해진 이유 #생각의파동 #shorts",
-      "video_id": "t2AFPciIQyc",
-      "published_kst": "12/05 19:09",
-      "views": 421,
-      "privacy": "public"
+      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
     }
   ],
   "bots": {

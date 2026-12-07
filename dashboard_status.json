@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:13:44.366346+09:00",
+  "updated_at": "2026-12-08T04:23:43.745391+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -59,17 +59,24 @@
       "privacy": "public"
     },
     {
+      "title": "가만히 멍때렸을 뿐인데 아이디어가 폭발하는 과학적 이유",
+      "video_id": "iOEYeC2nAJw",
+      "published_kst": "12/08 04:14",
+      "views": 124,
+      "privacy": "public"
+    },
+    {
       "title": "지친 직원들 앞에 데려온 한 사람의 정체 #shorts",
       "video_id": "8ZPHqK8aaaY",
       "published_kst": "12/07 19:12",
-      "views": 106,
+      "views": 150,
       "privacy": "public"
     },
     {
       "title": "불안과 과거의 굴레에서 벗어나는 법: 양자역학 관측자 효과와 10분 이완 명상",
       "video_id": "CrAacGgvSQQ",
       "published_kst": "12/07 05:41",
-      "views": 12,
+      "views": 13,
       "privacy": "public"
     },
     {
@@ -77,13 +84,6 @@
       "video_id": "MVW3I20IYsU",
       "published_kst": "12/07 05:37",
       "views": 1018,
-      "privacy": "public"
-    },
-    {
-      "title": "사면 떨어지고 팔면 오르는 사람들의 소름 돋는 공통점",
-      "video_id": "RnjVOBTJWVc",
-      "published_kst": "12/06 04:13",
-      "views": 13,
       "privacy": "public"
     }
   ],

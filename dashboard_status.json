@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:43:43.079768+09:00",
+  "updated_at": "2026-12-09T05:53:43.034852+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,10 +52,17 @@
   ],
   "youtube": [
     {
+      "title": "잠들기 직전 2분, 무의식 스위치를 켜는 법 (미주신경과 잠재의식 이완 명상)",
+      "video_id": "suQZgn4SaGI",
+      "published_kst": "12/09 05:51",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "잠들기 직전 2분 스위치 켜집니다",
       "video_id": "_N75wjKrltE",
       "published_kst": "12/09 05:30",
-      "views": 12,
+      "views": 171,
       "privacy": "public"
     },
     {
@@ -77,13 +84,6 @@
       "video_id": "iOEYeC2nAJw",
       "published_kst": "12/08 04:14",
       "views": 1015,
-      "privacy": "public"
-    },
-    {
-      "title": "지친 직원들 앞에 데려온 한 사람의 정체 #shorts",
-      "video_id": "8ZPHqK8aaaY",
-      "published_kst": "12/07 19:12",
-      "views": 512,
       "privacy": "public"
     }
   ],

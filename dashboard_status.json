@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:43:53.253802+09:00",
+  "updated_at": "2026-12-09T09:53:48.894869+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,39 +52,7 @@
   ],
   "youtube": [
     {
-      "title": "잠들기 직전 2분, 무의식 스위치를 켜는 법 (미주신경과 잠재의식 이완 명상)",
-      "video_id": "suQZgn4SaGI",
-      "published_kst": "12/09 05:51",
-      "views": 0,
-      "privacy": "public"
-    },
-    {
-      "title": "잠들기 직전 2분 스위치 켜집니다",
-      "video_id": "_N75wjKrltE",
-      "published_kst": "12/09 05:30",
-      "views": 252,
-      "privacy": "public"
-    },
-    {
-      "title": "당신이 아무리 말해도 상대가 안 듣는 진짜 이유 #shorts",
-      "video_id": "6d2JPjcn-Pc",
-      "published_kst": "12/08 19:05",
-      "views": 1036,
-      "privacy": "public"
-    },
-    {
-      "title": "멍때릴 때 뇌가 번뜩이는 아이디어를 내놓는 이유 — '디폴트 모드 네트워크(DMN)'와 창의성의 과학",
-      "video_id": "_TaUvu64fC8",
-      "published_kst": "12/08 04:13",
-      "views": 34,
-      "privacy": "public"
-    },
-    {
-      "title": "가만히 멍때렸을 뿐인데 아이디어가 폭발하는 과학적 이유",
-      "video_id": "iOEYeC2nAJw",
-      "published_kst": "12/08 04:14",
-      "views": 1011,
-      "privacy": "public"
+      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
     }
   ],
   "bots": {

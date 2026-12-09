@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:03:46.879781+09:00",
+  "updated_at": "2026-12-10T04:13:43.943481+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,20 @@
   ],
   "youtube": [
     {
+      "title": "주식으로 돈 다 날리는 사람들의 소름 돋는 공통점",
+      "video_id": "Jq5TzlENIbk",
+      "published_kst": "12/10 04:12",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
+      "title": "따면 내 실력, 잃으면 시장 탓? 당신의 계좌가 깡통이 되는 심리학적 이유",
+      "video_id": "2_GFHJk1ws8",
+      "published_kst": "12/10 04:11",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "잠들기 직전 2분, 무의식 스위치를 켜는 법 (미주신경과 잠재의식 이완 명상)",
       "video_id": "suQZgn4SaGI",
       "published_kst": "12/09 05:51",
@@ -70,20 +84,6 @@
       "video_id": "6d2JPjcn-Pc",
       "published_kst": "12/08 19:05",
       "views": 1062,
-      "privacy": "public"
-    },
-    {
-      "title": "멍때릴 때 뇌가 번뜩이는 아이디어를 내놓는 이유 — '디폴트 모드 네트워크(DMN)'와 창의성의 과학",
-      "video_id": "_TaUvu64fC8",
-      "published_kst": "12/08 04:13",
-      "views": 133,
-      "privacy": "public"
-    },
-    {
-      "title": "가만히 멍때렸을 뿐인데 아이디어가 폭발하는 과학적 이유",
-      "video_id": "iOEYeC2nAJw",
-      "published_kst": "12/08 04:14",
-      "views": 1013,
       "privacy": "public"
     }
   ],

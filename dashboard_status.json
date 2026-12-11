@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:53:43.441814+09:00",
+  "updated_at": "2026-12-11T09:03:44.898957+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -20,10 +20,10 @@
     {
       "category": "Travel",
       "domain": "brandnew901.blogspot.com",
-      "title": "겨울 홋카이도 여행 JR 홋카이도 레일패스 vs 구간별 편도 발권 비용 및 실효성 비교",
-      "url": "https://brandnew901.blogspot.com/2026/12/jr-vs.html",
-      "published_kst": "12/10 09:01",
-      "published_raw": "2026-12-09T16:01:52-08:00"
+      "title": "부모님 모시고 가는 해외여행 항공권 비즈니스 vs 이코노미 유료 좌석(비상구·레그룸) 가성비 비교와 선택 기준",
+      "url": "https://brandnew901.blogspot.com/2026/12/vs.html",
+      "published_kst": "12/11 09:02",
+      "published_raw": "2026-12-10T16:02:00-08:00"
     },
     {
       "category": "News",
@@ -55,14 +55,14 @@
       "title": "애쓰지 않을 때 거센 파도를 건넌다 | 불안과 후회를 멈추고 온전히 존재하는 법",
       "video_id": "jKpqC-2L1Jg",
       "published_kst": "12/11 05:40",
-      "views": 7,
+      "views": 8,
       "privacy": "public"
     },
     {
       "title": "애쓰지 않아야 건너갑니다",
       "video_id": "Dwho_7si6QE",
       "published_kst": "12/11 05:30",
-      "views": 885,
+      "views": 937,
       "privacy": "public"
     },
     {
@@ -83,7 +83,7 @@
       "title": "잠들기 직전 2분, 무의식 스위치를 켜는 법 (미주신경과 잠재의식 이완 명상)",
       "video_id": "suQZgn4SaGI",
       "published_kst": "12/09 05:51",
-      "views": 14,
+      "views": 15,
       "privacy": "public"
     }
   ],

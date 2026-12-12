@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:53:43.163266+09:00",
+  "updated_at": "2026-12-13T00:03:51.645402+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -69,7 +69,7 @@
       "title": "애쓰지 않을 때 거센 파도를 건넌다 | 불안과 후회를 멈추고 온전히 존재하는 법",
       "video_id": "jKpqC-2L1Jg",
       "published_kst": "12/11 05:40",
-      "views": 77,
+      "views": 78,
       "privacy": "public"
     },
     {
@@ -122,9 +122,9 @@
     }
   },
   "account": {
-    "buying_power": 6769461.0,
+    "error": "500 Server Error: Internal Server Error for url: https://openapi.tossinvest.com/api/v1/buying-power?currency=KRW",
     "stock_value_krw": 0,
-    "total_value_krw": 6769461,
+    "total_value_krw": 0,
     "unrealized_pnl_krw": 0
   },
   "threads": {

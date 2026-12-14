@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:03:43.513851+09:00",
+  "updated_at": "2026-12-14T19:13:42.725898+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "따뜻한 품 없이 자란 생명에게 생기는 일 #shorts",
+      "video_id": "XnQUS_khSaU",
+      "published_kst": "12/14 19:07",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "열심히 고를수록 불행해지는 뇌의 충격적인 비밀",
       "video_id": "F7TEU9_A-dI",
       "published_kst": "12/12 04:12",
@@ -77,13 +84,6 @@
       "video_id": "Dwho_7si6QE",
       "published_kst": "12/11 05:30",
       "views": 1001,
-      "privacy": "public"
-    },
-    {
-      "title": "주식으로 돈 다 날리는 사람들의 소름 돋는 공통점",
-      "video_id": "Jq5TzlENIbk",
-      "published_kst": "12/10 04:12",
-      "views": 1085,
       "privacy": "public"
     }
   ],

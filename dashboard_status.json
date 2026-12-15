@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:03:45.428741+09:00",
+  "updated_at": "2026-12-16T04:13:43.746254+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,20 @@
   ],
   "youtube": [
     {
+      "title": "시간은 왜 앞으로만 흐를까 — 엔트로피 법칙과 열역학 제2법칙이 말하는 삶의 비가역성",
+      "video_id": "EFCOLIPBXFg",
+      "published_kst": "12/16 04:11",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
+      "title": "우리가 과거로 절대 갈 수 없는 소름 돋는 과학적 이유",
+      "video_id": "RHvu02hXzUk",
+      "published_kst": "12/16 04:12",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "죽을힘을 다해 달려도 겨우 2분 차이였다 #shorts",
       "video_id": "n-Qo9hGy8I4",
       "published_kst": "12/15 19:06",
@@ -70,20 +84,6 @@
       "video_id": "F7TEU9_A-dI",
       "published_kst": "12/12 04:12",
       "views": 679,
-      "privacy": "public"
-    },
-    {
-      "title": "선택지가 많을수록 인생이 불행해지는 뇌과학적 이유",
-      "video_id": "27MKfj7gzWc",
-      "published_kst": "12/12 04:11",
-      "views": 8,
-      "privacy": "public"
-    },
-    {
-      "title": "애쓰지 않을 때 거센 파도를 건넌다 | 불안과 후회를 멈추고 온전히 존재하는 법",
-      "video_id": "jKpqC-2L1Jg",
-      "published_kst": "12/11 05:40",
-      "views": 117,
       "privacy": "public"
     }
   ],

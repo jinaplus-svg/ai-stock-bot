@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:23:43.246615+09:00",
+  "updated_at": "2026-12-17T00:33:43.283495+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -55,7 +55,7 @@
       "title": "사람을 직접 만나서 보면 생기는 일 #shorts",
       "video_id": "LPpuUNRMPJU",
       "published_kst": "12/16 19:08",
-      "views": 140,
+      "views": 144,
       "privacy": "public"
     },
     {
@@ -105,7 +105,7 @@
       "positions": []
     },
     "binance": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "daily_pnl": 0.0,
       "cumulative_pnl": 12.852799417647088,
       "trade_count_today": 0,

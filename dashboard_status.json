@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:23:42.679401+09:00",
+  "updated_at": "2026-12-17T10:33:43.215961+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,39 +52,7 @@
   ],
   "youtube": [
     {
-      "title": "왜 1억을 모은 사람에겐 돈이 저절로 붙을까? 양자물리학과 중력의 법칙이 밝혀낸 부의 파동",
-      "video_id": "9aDmH_FviyU",
-      "published_kst": "12/17 05:40",
-      "views": 5,
-      "privacy": "public"
-    },
-    {
-      "title": "1억과 10억 노력의 비밀",
-      "video_id": "24TEowIfRZ8",
-      "published_kst": "12/17 05:36",
-      "views": 1125,
-      "privacy": "public"
-    },
-    {
-      "title": "사람을 직접 만나서 보면 생기는 일 #shorts",
-      "video_id": "LPpuUNRMPJU",
-      "published_kst": "12/16 19:08",
-      "views": 183,
-      "privacy": "public"
-    },
-    {
-      "title": "시간은 왜 앞으로만 흐를까 — 엔트로피 법칙과 열역학 제2법칙이 말하는 삶의 비가역성",
-      "video_id": "EFCOLIPBXFg",
-      "published_kst": "12/16 04:11",
-      "views": 5,
-      "privacy": "public"
-    },
-    {
-      "title": "우리가 과거로 절대 갈 수 없는 소름 돋는 과학적 이유",
-      "video_id": "RHvu02hXzUk",
-      "published_kst": "12/16 04:12",
-      "views": 459,
-      "privacy": "public"
+      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
     }
   ],
   "bots": {

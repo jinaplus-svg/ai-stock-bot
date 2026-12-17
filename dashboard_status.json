@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:03:48.050743+09:00",
+  "updated_at": "2026-12-17T19:13:43.060548+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "120만 원을 쥐고도 지옥을 맛본 이유 #shorts",
+      "video_id": "f2NfXQB4eCw",
+      "published_kst": "12/17 19:06",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "왜 1억을 모은 사람에겐 돈이 저절로 붙을까? 양자물리학과 중력의 법칙이 밝혀낸 부의 파동",
       "video_id": "9aDmH_FviyU",
       "published_kst": "12/17 05:40",
@@ -77,13 +84,6 @@
       "video_id": "EFCOLIPBXFg",
       "published_kst": "12/16 04:11",
       "views": 5,
-      "privacy": "public"
-    },
-    {
-      "title": "우리가 과거로 절대 갈 수 없는 소름 돋는 과학적 이유",
-      "video_id": "RHvu02hXzUk",
-      "published_kst": "12/16 04:12",
-      "views": 481,
       "privacy": "public"
     }
   ],

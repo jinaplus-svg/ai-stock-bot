@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:23:43.086662+09:00",
+  "updated_at": "2026-12-19T05:33:43.115738+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,10 +52,24 @@
   ],
   "youtube": [
     {
+      "title": "월급의 10%와 2분 명상으로 가짜 부자의 함정을 벗어나는 법 | 부와 내면의 파동을 바꾸는 양자 의식 법칙",
+      "video_id": "uErShj4z0zg",
+      "published_kst": "12/19 05:32",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
+      "title": "월급 10%의 비밀 통장이 채워진다",
+      "video_id": "4gZiRSrai6U",
+      "published_kst": "12/19 05:29",
+      "views": 22,
+      "privacy": "public"
+    },
+    {
       "title": "18분 강연 중 단 1분으로 청중을 얼린 비결 #shorts",
       "video_id": "dVHpnCAKlY0",
       "published_kst": "12/18 19:06",
-      "views": 210,
+      "views": 209,
       "privacy": "public"
     },
     {
@@ -70,20 +84,6 @@
       "video_id": "9aDmH_FviyU",
       "published_kst": "12/17 05:40",
       "views": 17,
-      "privacy": "public"
-    },
-    {
-      "title": "1억과 10억 노력의 비밀",
-      "video_id": "24TEowIfRZ8",
-      "published_kst": "12/17 05:36",
-      "views": 1238,
-      "privacy": "public"
-    },
-    {
-      "title": "사람을 직접 만나서 보면 생기는 일 #shorts",
-      "video_id": "LPpuUNRMPJU",
-      "published_kst": "12/16 19:08",
-      "views": 195,
       "privacy": "public"
     }
   ],

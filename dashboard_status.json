@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:23:43.705694+09:00",
+  "updated_at": "2026-12-19T00:33:43.570045+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -55,7 +55,7 @@
       "title": "18분 강연 중 단 1분으로 청중을 얼린 비결 #shorts",
       "video_id": "dVHpnCAKlY0",
       "published_kst": "12/18 19:06",
-      "views": 164,
+      "views": 168,
       "privacy": "public"
     },
     {
@@ -105,7 +105,7 @@
       "positions": []
     },
     "binance": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "daily_pnl": 0.0,
       "cumulative_pnl": 12.852799417647088,
       "trade_count_today": 0,

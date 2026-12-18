@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:03:49.390483+09:00",
+  "updated_at": "2026-12-18T19:13:44.191241+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "18분 강연 중 단 1분으로 청중을 얼린 비결 #shorts",
+      "video_id": "dVHpnCAKlY0",
+      "published_kst": "12/18 19:06",
+      "views": 1,
+      "privacy": "public"
+    },
+    {
       "title": "120만 원을 쥐고도 지옥을 맛본 이유 #shorts",
       "video_id": "f2NfXQB4eCw",
       "published_kst": "12/17 19:06",
@@ -77,13 +84,6 @@
       "video_id": "LPpuUNRMPJU",
       "published_kst": "12/16 19:08",
       "views": 195,
-      "privacy": "public"
-    },
-    {
-      "title": "시간은 왜 앞으로만 흐를까 — 엔트로피 법칙과 열역학 제2법칙이 말하는 삶의 비가역성",
-      "video_id": "EFCOLIPBXFg",
-      "published_kst": "12/16 04:11",
-      "views": 6,
       "privacy": "public"
     }
   ],

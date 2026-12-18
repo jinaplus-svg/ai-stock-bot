@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:23:55.629809+09:00",
+  "updated_at": "2026-12-18T15:33:58.058833+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -105,7 +105,7 @@
       "positions": []
     },
     "binance": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "daily_pnl": 0.0,
       "cumulative_pnl": 12.852799417647088,
       "trade_count_today": 0,

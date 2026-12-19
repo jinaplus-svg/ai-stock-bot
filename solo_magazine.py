@@ -247,7 +247,7 @@ CSS = """<style>
 .jm .pic{background:#fff;border:1px solid var(--line);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;padding:14px}
 .jm .pic img{max-height:100%;object-fit:contain}
 .jm .fit{font-size:14px;color:var(--green);font-weight:700;margin:0 0 4px}
-.jm .item h3{font-size:20px}
+.jm .item h3{font-size:20px;margin-top:0}
 .jm .price{font-size:20px;font-weight:700;margin:0 0 10px}
 .jm dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0 0 16px;font-size:15px;line-height:1.6}
 .jm dt{color:var(--sub);margin:0}.jm dd{margin:0}

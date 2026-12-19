@@ -1133,6 +1133,7 @@ def magazine_wrap(category, top, body, tail, has_photo, date=None):
     kst = datetime.timezone(datetime.timedelta(hours=9))
     date = date or datetime.datetime.now(kst)
     name = {"travel": "여행 준비", "stock": "투자 공부", "food": "음식", "it": "디지털", "news": "생활"}.get(category, "가이드")
+    body = body.replace("`", "")
     body = re.sub(r"(<table.*?</table>)", r'<div class="tw">\1</div>', body, flags=re.DOTALL)
     note = '<p class="credit">본문의 분위기 사진은 AI로 만든 이미지예요. 실제 장소나 화면과 다를 수 있어요.</p>' if has_photo else ""
     return (f'{CSS}\n<div class="jm"><div class="mast"><span>{name}</span><span>{date:%Y. %m. %d}</span></div>'

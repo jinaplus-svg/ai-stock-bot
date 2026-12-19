@@ -30,8 +30,8 @@ COUPANG_DOMAIN = "https://api-gateway.coupang.com"
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 # 🌟 [v2] gemini-2.5-flash 10/16 단종 예정 — gemini-3.7-flash(기본) + gemini-3.5-flash(폴백)로 교체.
-GEMINI_MODEL_PRIMARY = "gemini-3.7-flash"
-GEMINI_MODEL_FALLBACK = "gemini-3.5-flash"
+GEMINI_MODEL_PRIMARY = "gemini-3.8-flash"
+GEMINI_MODEL_FALLBACK = "gemini-3.5-flash-lite"
 XAI_API_KEY = os.environ.get("XAI")
 
 GOOGLE_OAUTH_TOKEN_STR = os.environ.get("SOLO_GOOGLE_TOKEN")  # [FIX] 5개 카테고리 블로그와 계정이 달라서 별도 시크릿 사용
@@ -509,88 +509,32 @@ def build_blog_html(script_data, section_images, product, deeplink):
     return "\n".join(parts)
 
 
-def upload_to_blogger(title, content_html):
-    service = _get_blogger_service()
-    post = service.posts().insert(blogId=SOLO_BLOG_ID, body={"title": title, "content": content_html}).execute()
-    return post.get("url")
+def upload_to_blogger(title, content_html, labels=None, post_url=None):
+    """post_url을 주면 새 글 대신 그 글을 바꾼다(주소는 그대로)."""
+    posts = _get_blogger_service().posts()
+    body = {"title": title, "content": content_html, "labels": labels or []}
+    if post_url:
+        old = posts.getByPath(blogId=SOLO_BLOG_ID, path=re.sub(r"^https?://[^/]+", "", post_url)).execute()
+        return posts.patch(blogId=SOLO_BLOG_ID, postId=old["id"], body=body).execute().get("url")
+    return posts.insert(blogId=SOLO_BLOG_ID, body=body).execute().get("url")
 
 
-# ==========================================
-# 메인
-# ==========================================
 def main():
-    print("1) 최근 포스트 조회 중...")
-    recent_titles = get_recent_post_titles(SOLO_BLOG_ID)
-    print(f"   최근 제목 {len(recent_titles)}건 확보")
-
-    print("2) 쿠팡 인기상품 스캔 중...")
-    candidates = scan_trending_products(top_n=8)
-    print(f"   후보 {len(candidates)}건")
-    if not candidates:
-        print("❌ 후보 없음")
-        send_telegram("❌ [자취템] 쿠팡 인기상품을 가져오지 못했습니다.")
-        return
-
-    product = pick_product_auto(candidates, recent_titles)
-    print(f"✅ 3) 선택된 상품: {product['name']}")
-
-    print("4) 상품 스펙 검색 중...")
-    specs_text = fetch_product_specs_via_search(product["name"])
-    print(f"   스펙 텍스트 길이: {len(specs_text)}")
-
-    print("5) Gemini 블로그 대본 생성 중...")
-    script_data, err = generate_blog_script(product, specs_text)
-    if err or not script_data:
-        print(f"❌ 대본 생성 실패: {err}")
-        send_telegram(f"❌ [자취템] 대본 생성 실패: {err}")
-        return
-    print(f"   제목: {script_data.get('title')}")
-
-    job_id = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
-    sections = script_data.get("sections", [])
-    grid_prompt = script_data.get("grid_image_prompt", "")
-    section_images = [None] * len(sections)
-
-    grid_order = ["intro", "problem", "solution", "tips"]
-
-    print("6) xAI 배경 그리드 이미지 생성 중...")
-    crop_paths = None
-    if grid_prompt:
-        grid_path = f"./_bloggrid_{job_id}.jpg"
-        if generate_xai_image(grid_prompt, grid_path, aspect_ratio="16:9"):
-            print("   배경 이미지 생성 성공, 4분할 중...")
-            crop_paths = split_grid_2x2(grid_path, job_id)
-        else:
-            print("⚠️ 배경 이미지 생성 실패, 이미지 없이 진행")
-    else:
-        print("⚠️ grid_image_prompt 없음")
-
-    if crop_paths:
-        # 캐릭터가 이미지 생성 시점에 배경과 같이 그려지므로, 별도 합성 없이 그대로 인코딩만 한다.
-        crop_urls = [image_file_to_data_uri(fp) for fp in crop_paths]
-        for i, sec in enumerate(sections):
-            if sec.get("section_type") in grid_order:
-                section_images[i] = crop_urls[grid_order.index(sec.get("section_type"))]
-
-    deeplink = product.get("url", "")
-    content_html = build_blog_html(script_data, section_images, product, deeplink)
-    title = script_data.get("title", product["name"])
-    print(f"7) HTML 조립 완료 (길이 {len(content_html)})")
-
-    print("8) 블로거 발행 중...")
+    """[2026-12-19] 상품 1개 '후기'형 → 3개 비교 가이드(solo_magazine.py)로 교체.
+    써 보지 않은 상품에 후기 표현을 쓰지 않는다(2026-12-16 사용자 지시)."""
+    import solo_magazine
+    replace_url = os.environ.get("REPLACE_URL", "").strip()
+    recent_titles = get_recent_post_titles(SOLO_BLOG_ID, max_results=20)
     try:
-        link = upload_to_blogger(title, content_html)
-        print(f"✅ 발행 완료: {link}")
-        send_telegram(f"✅ [자취템] 자동 발행 완료!\n📦 상품: {product['name']}\n📝 {title}\n👉 {link}")
+        title, content, labels, products = solo_magazine.make(recent_titles, os.environ.get("TOPIC", "").strip())
+        link = upload_to_blogger(title, content, labels, replace_url or None)
     except Exception as e:
-        print(f"❌ 발행 실패: {e}")
-        send_telegram(f"❌ [자취템] 발행 실패: {e}")
+        msg = re.sub(r"key=[^&\s]+", "key=***", str(e))
+        send_telegram(f"❌ [자취템] 발행 실패: {msg}")
+        raise
+    print(f"✅ 발행 완료: {link}")
+    send_telegram(f"✅ [자취템] 비교 가이드 {'교체' if replace_url else '발행'}\n{title}\n👉 {link}")
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception:
-        import traceback
-        traceback.print_exc()
-        raise
+    main()

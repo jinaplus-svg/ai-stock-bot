@@ -4,6 +4,18 @@ on:
   schedule:
     - cron: '0 6 * * *'   # 매일 15:00 KST (UTC 06:00)
   workflow_dispatch:
+    inputs:
+      replace_url:
+        description: "새 글 대신 바꿀 글 주소(비우면 새 글)"
+        required: false
+        default: ""
+      topic:
+        description: "주제(비우면 자동)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write  # 글 사진을 저장소에 올리기 위해 필요
 
 jobs:
   run:
@@ -34,4 +46,6 @@ jobs:
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
+          REPLACE_URL: ${{ github.event.inputs.replace_url }}
+          TOPIC: ${{ github.event.inputs.topic }}
         run: python -u auto_soloitems.py

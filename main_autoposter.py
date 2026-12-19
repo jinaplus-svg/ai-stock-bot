@@ -27,8 +27,8 @@ XAI_API_KEY = os.environ.get("XAI")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 # 🌟 [v4] 본문/대본 생성을 GPT-4o에서 Gemini로 교체(비용 절감) — gemini-3.7-flash(기본, 최신
 # 프로모션가) 실패 시 gemini-3.5-flash(안정판)로 자동 폴백.
-GEMINI_MODEL_PRIMARY = "gemini-3.7-flash"
-GEMINI_MODEL_FALLBACK = "gemini-3.5-flash"
+GEMINI_MODEL_PRIMARY = "gemini-3.8-flash"
+GEMINI_MODEL_FALLBACK = "gemini-3.5-flash-lite"
 GOOGLE_OAUTH_TOKEN_STR = os.environ.get("GOOGLE_TOKEN")
 TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 CHAT_ID = os.environ.get("CHAT_ID")
@@ -66,7 +66,7 @@ def _call_gemini_text(system_prompt, user_content, temperature=0.8, max_output_t
         payload = {
             "contents": [{"parts": [{"text": user_content}]}],
             "generationConfig": {"temperature": temperature, "maxOutputTokens": max_output_tokens,
-                                  "thinkingConfig": {"thinkingBudget": 0}},
+                                  **({} if "lite" in model else {"thinkingConfig": {"thinkingBudget": 0}})},
         }
         if system_prompt:
             payload["systemInstruction"] = {"parts": [{"text": system_prompt}]}
@@ -965,37 +965,43 @@ def pick_evergreen_topic(category, existing_titles):
 
 
 def research_topic(topic):
-    """여러 출처를 모아 사실 근거로 쓴다(한 기사 요약이 아니라 교차 확인). (자료 텍스트, [(제목, url)])"""
-    if not TAVILY_API_KEY:
-        return "", []
-    try:
-        res = requests.post("https://api.tavily.com/search", json={
-            "api_key": TAVILY_API_KEY, "query": topic, "search_depth": "advanced",
-            "include_raw_content": True, "max_results": 6}, timeout=30)
-        res.raise_for_status()
-        chunks, sources = [], []
-        for r in res.json().get("results", []):
-            body = (r.get("raw_content") or r.get("content") or "").strip()
-            if len(body) < 300:
-                continue
-            chunks.append(f"[자료 {len(chunks) + 1}] {r.get('title', '')}\n{body[:2500]}")
-            sources.append((r.get("title", "참고 자료"), r.get("url", "")))
-            if len(chunks) >= 4:
-                break
-        return "\n\n".join(chunks), sources
-    except Exception as e:
-        print(f"⚠️ 자료 조사 실패: {e}")
-        return "", []
+    """[2026-12-19] Tavily 월 한도 소진(432)으로 발행이 멈춰 제미나이 구글 검색으로 교체. (자료, [(제목, url)])"""
+    prompt = (f"'{topic}'에 답하는 글을 쓰기 위한 자료를 웹에서 검색해 정리해줘.\n"
+              "- 공식 기관·운영사·제도 안내 페이지를 우선하고, 서로 다른 곳 3곳 이상을 확인\n"
+              "- 확인된 사실만 항목별로 자세히(요금·시간·조건·절차·예외·주의점). 수치에는 기준 시점을 같이\n"
+              "- 출처끼리 다르거나 확인되지 않는 내용은 '확인 필요'로 표시\n- 한국어로 2,500자 이상, 개인 후기·추측 제외")
+    for model in (GEMINI_MODEL_PRIMARY, GEMINI_MODEL_FALLBACK):
+        try:
+            res = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}",
+                json={"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
+                      "generationConfig": {"temperature": 0.2, "maxOutputTokens": 8192}}, timeout=180)
+            res.raise_for_status()
+            cand = res.json()["candidates"][0]
+            text = "".join(p.get("text", "") for p in cand["content"]["parts"]).strip()
+            sources, seen = [], set()
+            for c in cand.get("groundingMetadata", {}).get("groundingChunks", []):
+                web = c.get("web") or {}
+                try:  # 구글 중계 주소 → 실제 주소
+                    url = requests.get(web.get("uri", ""), timeout=10, allow_redirects=False).headers.get("Location", "")
+                except Exception:
+                    continue
+                if url.startswith("http") and url not in seen:
+                    seen.add(url)
+                    sources.append((web.get("title") or "참고 자료", url))
+                if len(sources) >= 6:
+                    break
+            if len(text) >= 1500 and len(sources) >= 2:
+                return text, sources
+            print(f"⚠️ [{model}] 조사 자료 부족: {len(text)}자, 출처 {len(sources)}곳")
+        except Exception as e:
+            print(f"⚠️ [{model}] 자료 조사 실패: " + re.sub(r"key=[^&\s]+", "key=***", str(e)))
+    return "", []
 
 
 def write_evergreen_post(category, topic, research):
     niche = BLOG_NICHE[category]
-    # 테마 기본 인용구 스타일(가운데 정렬·큰 이탤릭)이 요약 박스를 읽기 어렵게 만들어서 명시적으로 덮어쓴다
-    blockquote_style = 'style="border-left: 5px solid #2b6cb0; padding: 16px 22px; margin: 30px 0; background-color: #f5f9ff; color: #1a202c; font-weight: 600; font-style: normal; font-size: 1em; text-align: left; line-height: 1.75; border-radius: 0 10px 10px 0;"'
-    table_style = 'style="width: 100%; border-collapse: collapse; margin: 28px 0; font-size: 0.95em;"'
-    cell = 'style="padding: 12px 14px; border: 1px solid #e2e8f0; text-align: left;"'
-    head = 'style="padding: 12px 14px; border: 1px solid #e2e8f0; background:#edf2f7; text-align:left;"'
-    disclaimer = ("<p style=\"font-size:0.85em;color:#718096;\">※ 이 글은 일반적인 정보 제공을 위한 것이며 투자 권유가 아닙니다. "
+    disclaimer = ("<p class=\"ad\">※ 이 글은 일반적인 정보 제공을 위한 것이며 투자 권유가 아닙니다. "
                   "투자 판단과 책임은 본인에게 있습니다.</p>") if category == "stock" else ""
 
     system_prompt = f"""
@@ -1014,11 +1020,11 @@ def write_evergreen_post(category, topic, research):
     [글 구조 — 순서 유지]
     <h2>검색어가 앞에 오는 명확한 제목 (예: 제주 2박3일 뚜벅이 코스, 버스로 도는 법)</h2>
     <p>이 글이 누구에게, 무엇을 해결해주는지 2~3문장</p>
-    <blockquote {blockquote_style}>핵심 답 3줄 요약 (바쁜 독자용)</blockquote>
+    <blockquote>핵심 답 3줄 요약 (바쁜 독자용)</blockquote>
     [IMAGE_1]
     <h2>소제목 1</h2> 본문 (필요하면 <h3>로 세분)
     <h2>소제목 2</h2> 본문
-    <table {table_style}><thead><tr><th {head}>비교 항목</th><th {head}>내용</th></tr></thead><tbody><tr><td {cell}>..</td><td {cell}>..</td></tr></tbody></table>
+    <table><thead><tr><th>비교 항목</th><th>내용</th></tr></thead><tbody><tr><td>..</td><td>..</td></tr></tbody></table>
       (비교·정리할 데이터가 자료에 있을 때만. 없으면 표 생략)
     [IMAGE_2]
     <h2>소제목 3 (선택 팁 / 흔한 실수 / 체크리스트 중 글에 맞는 것)</h2> <ul><li>..</li></ul>
@@ -1045,24 +1051,12 @@ def attach_images(category, title, body):
     """[v8] 대표 정보 카드(맨 위) + 주제 사진 1장([IMAGE_2] 자리). 이미지 실패는 발행을 막지 않는다."""
     import blog_images as bi
     made = []  # (경로, 위치, alt, 캡션)
-    try:
-        summary = re.search(r"<blockquote[^>]*>(.*?)</blockquote>", body, re.DOTALL)
-        summary_text = re.sub(r"<[^>]+>", " ", summary.group(1)) if summary else title
-        points = bi.card_points(_call_gemini_text, title, summary_text)
-        if not points:  # 요약 추출이 실패하면 본문 소제목으로 대신한다(항상 존재)
-            heads = [re.sub(r"<[^>]+>", "", h).strip() for h in re.findall(r"<h2[^>]*>(.*?)</h2>", body, re.DOTALL)]
-            points = [h for h in heads if h and not any(k in h for k in ("자주 묻는", "정리", "FAQ"))][:3]
-            print(f"ℹ️ 카드 요약 대신 소제목 사용: {points}")
-        if points:
-            made.append((bi.make_title_card(category, title, points, "_card.png"), "top",
-                         f"{title} 핵심 정리: " + " / ".join(points), None))
+    try:  # [2026-12-19] 글자 카드를 없애고 한 번 생성한 2x2에서 대표·본문 사진을 고른다
+        photos = bi.generate_photo_pair(xai_client, _call_gemini_text, category, title)
+        made.append((photos[0], "top", title, None))
+        made.append((photos[1], "mid", title, None))
     except Exception as e:
-        print(f"⚠️ 대표 카드 생성 실패: {e}")
-    try:
-        made.append((bi.generate_scene_photo(xai_client, _call_gemini_text, category, title, "_scene.jpg"),
-                     "mid", title, "이해를 돕기 위해 생성한 이미지"))
-    except Exception as e:
-        print(f"⚠️ 본문 사진 생성 실패: {e}")
+        print(f"⚠️ 사진 생성 실패: {e}")
 
     chart_label = None
     plain = re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<[^>]+>", " ", body, flags=re.DOTALL))
@@ -1095,9 +1089,8 @@ def attach_images(category, title, body):
     srcs = urls or [bi.to_data_uri(m[0]) for m in made]
     top_html, mid_html, chart_html, route_html = "", "", "", ""
     for (path, where, alt, caption), src in zip(made, srcs):
-        cap = f'<p style="font-size:0.8em;color:#a0aec0;margin-top:6px;">{caption}</p>' if caption else ""
-        tag = (f'<div style="text-align:center;margin:28px 0;"><img src="{src}" alt="{html.escape(alt)}" '
-               f'loading="lazy" style="max-width:100%;height:auto;border-radius:12px;">{cap}</div>')
+        tag = (f'<figure{" class=" + chr(34) + "top" + chr(34) if where == "top" else ""}>'
+               f'<img src="{src}" alt="{html.escape(alt)}"></figure>')
         if where == "top":
             top_html = tag
         elif where == "chart":
@@ -1131,7 +1124,19 @@ def attach_images(category, title, body):
         body = _insert_after_mention(body, route_html, route_label)
     if chart_html:
         body = _insert_after_mention(body, chart_html, chart_label)
-    return top_html + body
+    return top_html, body
+
+
+def magazine_wrap(category, top, body, tail, has_photo, date=None):
+    """본문을 잡지형 틀(.jm)에 담는다. 표는 휴대폰에서 옆으로 밀어 볼 수 있게 감싼다."""
+    from solo_magazine import CSS
+    kst = datetime.timezone(datetime.timedelta(hours=9))
+    date = date or datetime.datetime.now(kst)
+    name = {"travel": "여행 준비", "stock": "투자 공부", "food": "음식", "it": "디지털", "news": "생활"}.get(category, "가이드")
+    body = re.sub(r"(<table.*?</table>)", r'<div class="tw">\1</div>', body, flags=re.DOTALL)
+    note = '<p class="credit">본문의 분위기 사진은 AI로 만든 이미지예요. 실제 장소나 화면과 다를 수 있어요.</p>' if has_photo else ""
+    return (f'{CSS}\n<div class="jm"><div class="mast"><span>{name}</span><span>{date:%Y. %m. %d}</span></div>'
+            f'{top}{body}{tail}{note}</div>')
 
 
 def body_chars(html_content):
@@ -1145,8 +1150,8 @@ def sources_html(sources):
                     for t, u in sources if u)
     kst = datetime.timezone(datetime.timedelta(hours=9))
     stamp = datetime.datetime.now(kst).strftime("%Y년 %m월 %d일")
-    return (f'<h3 style="margin-top:40px;">참고 자료</h3><ul style="font-size:0.9em;">{items}</ul>'
-            f'<p style="font-size:0.85em;color:#718096;">※ {stamp} 기준 공개 자료를 정리한 글입니다. '
+    return (f'<h2>참고 자료</h2><ul class="src">{items}</ul>'
+            f'<p class="ad">{stamp} 기준 공개 자료를 정리한 글입니다. '
             f'가격·수수료·운영 정보는 바뀔 수 있으니 방문·가입 전 공식 채널에서 한 번 더 확인하세요.</p>')
 
 
@@ -1159,7 +1164,7 @@ def blog_info_footer(blog_id):
         return ""
     links = " · ".join(f'<a href="{p["url"]}">{html.escape(p["title"])}</a>'
                        for p in sorted(pages, key=lambda p: p["title"] != "소개"))
-    return f'<p style="margin-top:36px;font-size:0.85em;color:#718096;border-top:1px solid #e2e8f0;padding-top:14px;">블로그 안내: {links}</p>' if links else ""
+    return f'<p class="credit">블로그 안내: {links}</p>' if links else ""
 
 
 def run_evergreen(category, blog_id):
@@ -1183,8 +1188,8 @@ def run_evergreen(category, blog_id):
         if n < MIN_BODY_CHARS or is_recent_duplicate(title, existing):
             print(f"⚠️ 품질/중복 기준 미달({n}자) — 다른 주제로")
             continue
-        body = attach_images(category, title, body)
-        body += sources_html(sources) + blog_info_footer(blog_id)
+        top, body = attach_images(category, title, body)
+        body = magazine_wrap(category, top, body, sources_html(sources) + blog_info_footer(blog_id), bool(top))
         url = post_to_blogger(blog_id, title, body, labels=[BLOG_LABEL.get(category, category)])
         _save_topic_history(category, topic)
         send_telegram(f"📝 [{category.upper()}] 정보글 발행\n{title}\n{n:,}자 · 참고자료 {len(sources)}건\n👉 {url}")

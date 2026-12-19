@@ -29,8 +29,8 @@ IMG_DIR = "blog_images"
 W, H = 1200, 675
 
 THEME = {  # (배경 위, 배경 아래, 강조색)
-    "travel": ((15, 118, 110), (19, 78, 74), (94, 234, 212)),
-    "stock": ((30, 58, 138), (15, 23, 42), (147, 197, 253)),
+    "travel": ((47, 90, 71), (23, 25, 28), (158, 186, 172)),
+    "stock": ((47, 90, 71), (23, 25, 28), (158, 186, 172)),
     "food": ((194, 65, 12), (124, 45, 18), (253, 186, 116)),
     "it": ((91, 33, 182), (46, 16, 101), (196, 181, 253)),
     "news": ((51, 65, 85), (15, 23, 42), (203, 213, 225)),
@@ -148,6 +148,32 @@ def generate_scene_photo(xai_client, gemini_text, category, title, out_path):
         img = img.resize((1400, int(img.height * 1400 / img.width)), Image.Resampling.LANCZOS)
     img.save(out_path, "JPEG", quality=84, optimize=True, progressive=True)
     return out_path
+
+
+def generate_photo_pair(xai_client, gemini_text, category, title):
+    """[2026-12-19] 한 번 생성한 2x2 장면에서 서로 다른 두 컷을 잘라 (대표, 본문)으로 쓴다. 비용은 한 장 값 그대로."""
+    subject = ("여행 준비물과 이동 중의 정물(가방, 지도, 신발, 창가 좌석, 찻잔 등 글 주제에 맞게). 실제 장소로 오해할 산·건물·명소 풍경은 금지" if category == "travel"
+               else "주제를 은유하는 책상 위 정물(노트, 펜, 동전, 저울, 화분, 창가 빛). 숫자나 차트가 보이는 화면·지폐 금지")
+    raw = gemini_text(None, f"글 제목: {title}\n잡지 화보에 쓸 사진 4장의 장면을 영어로 묘사해줘. 소재: {subject}. "
+                            "사람 없이, 4장은 물건과 배경까지 서로 다르게(같은 소품 반복 금지), 구도도 다르게(넓은 장면, 클로즈업, 위에서 본 장면, 창가·역광). "
+                            'JSON 배열로만: ["..","..","..",".."]', temperature=0.6, max_output_tokens=900)
+    scenes = [str(x).strip().rstrip(".") for x in json.loads(re.search(r"\[.*\]", raw, re.DOTALL).group(0))][:4]
+    pos = ("Top-left", "Top-right", "Bottom-left", "Bottom-right")
+    prompt = ("A 2x2 contact sheet of four separate editorial magazine photographs, equal panels, no borders. "
+              + " ".join(f"{p}: {s}." for p, s in zip(pos, scenes))
+              + " Consistent calm color palette, natural light, real camera look, 35mm, gentle film tones, negative space. "
+                "No people, no text, no letters, no logos, no signs, no numbers.")
+    res = xai_client.images.generate(model="grok-imagine-image", prompt=prompt,
+                                     extra_body={"aspect_ratio": "16:9", "resolution": "2k"}, n=1)
+    img = Image.open(io.BytesIO(requests.get(res.data[0].url, timeout=60).content)).convert("RGB")
+    w, h = img.width // 2, img.height // 2
+    m = int(w * 0.02)
+    outs = []
+    for n, (x, y) in enumerate(((0, 0), (w, h))):
+        out = f"_photo{n}.jpg"
+        img.crop((x + m, y + m, x + w - m, y + h - m)).save(out, "JPEG", quality=88, optimize=True, progressive=True)
+        outs.append(out)
+    return outs
 
 
 def card_points(gemini_text, title, summary_text):
@@ -340,7 +366,9 @@ def render_route(spec, category, out_path):
         y = head_h + r * row_h + 20
         cy = y + 44
         d.rounded_rectangle((pad, cy - 26, pad + label_w - 16, cy + 26), radius=26, fill=top)
-        lb = str(day.get("label", f"{r + 1}구간"))[:6]
+        lb = str(day.get("label") or "")
+        if not lb or d.textlength(lb, font=f_label) > label_w - 40:  # 길면 잘리므로 번호로
+            lb = f"코스 {r + 1}"
         d.text((pad + (label_w - 16 - d.textlength(lb, font=f_label)) / 2, cy - 16), lb, font=f_label, fill=(255, 255, 255))
 
         stops = day["stops"]

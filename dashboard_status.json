@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:23:43.874227+09:00",
+  "updated_at": "2026-12-19T09:33:44.319509+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,39 +52,7 @@
   ],
   "youtube": [
     {
-      "title": "월급의 10%와 2분 명상으로 가짜 부자의 함정을 벗어나는 법 | 부와 내면의 파동을 바꾸는 양자 의식 법칙",
-      "video_id": "uErShj4z0zg",
-      "published_kst": "12/19 05:32",
-      "views": 1,
-      "privacy": "public"
-    },
-    {
-      "title": "월급 10%의 비밀 통장이 채워진다",
-      "video_id": "4gZiRSrai6U",
-      "published_kst": "12/19 05:29",
-      "views": 1095,
-      "privacy": "public"
-    },
-    {
-      "title": "18분 강연 중 단 1분으로 청중을 얼린 비결 #shorts",
-      "video_id": "dVHpnCAKlY0",
-      "published_kst": "12/18 19:06",
-      "views": 215,
-      "privacy": "public"
-    },
-    {
-      "title": "120만 원을 쥐고도 지옥을 맛본 이유 #shorts",
-      "video_id": "f2NfXQB4eCw",
-      "published_kst": "12/17 19:06",
-      "views": 6,
-      "privacy": "public"
-    },
-    {
-      "title": "왜 1억을 모은 사람에겐 돈이 저절로 붙을까? 양자물리학과 중력의 법칙이 밝혀낸 부의 파동",
-      "video_id": "9aDmH_FviyU",
-      "published_kst": "12/17 05:40",
-      "views": 17,
-      "privacy": "public"
+      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
     }
   ],
   "bots": {

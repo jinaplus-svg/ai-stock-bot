@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:33:43.451543+09:00",
+  "updated_at": "2026-12-21T05:43:42.794250+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,10 +52,17 @@
   ],
   "youtube": [
     {
+      "title": "끌어당기려 애쓰지 마세요: 60조 개 세포가 우주와 공명할 때 일어나는 기적 (양자역학 수면 명상)",
+      "video_id": "WiorZiO3Ky0",
+      "published_kst": "12/21 05:34",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "60조개 세포 당기지 마세요",
       "video_id": "wS0iDZqTR98",
       "published_kst": "12/21 05:31",
-      "views": 0,
+      "views": 138,
       "privacy": "public"
     },
     {
@@ -77,13 +84,6 @@
       "video_id": "4gZiRSrai6U",
       "published_kst": "12/19 05:29",
       "views": 1094,
-      "privacy": "public"
-    },
-    {
-      "title": "18분 강연 중 단 1분으로 청중을 얼린 비결 #shorts",
-      "video_id": "dVHpnCAKlY0",
-      "published_kst": "12/18 19:06",
-      "views": 226,
       "privacy": "public"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:23:43.563274+09:00",
+  "updated_at": "2026-12-21T05:33:43.451543+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "60조개 세포 당기지 마세요",
+      "video_id": "wS0iDZqTR98",
+      "published_kst": "12/21 05:31",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "온종일 걱정만 하던 남자가 배에 관을 실었을 때 #shorts",
       "video_id": "mDwI_0i0ObI",
       "published_kst": "12/20 19:17",
@@ -77,13 +84,6 @@
       "video_id": "dVHpnCAKlY0",
       "published_kst": "12/18 19:06",
       "views": 226,
-      "privacy": "public"
-    },
-    {
-      "title": "120만 원을 쥐고도 지옥을 맛본 이유 #shorts",
-      "video_id": "f2NfXQB4eCw",
-      "published_kst": "12/17 19:06",
-      "views": 9,
       "privacy": "public"
     }
   ],

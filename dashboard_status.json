@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:43:43.090340+09:00",
+  "updated_at": "2026-12-22T09:53:43.246213+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,7 +52,39 @@
   ],
   "youtube": [
     {
-      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
+      "title": "공짜 돈만 생기면 다 써버리는 사람들의 소름 돋는 뇌 구조",
+      "video_id": "qiwWyWE23wo",
+      "published_kst": "12/22 04:39",
+      "views": 382,
+      "privacy": "public"
+    },
+    {
+      "title": "공짜 돈은 왜 쉽게 쓸까? — 뇌가 돈마다 다른 이름표를 붙이는 '심적 회계'의 함정",
+      "video_id": "x1aEJIa36ao",
+      "published_kst": "12/22 04:38",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
+      "title": "끌어당기려 애쓰지 마세요: 60조 개 세포가 우주와 공명할 때 일어나는 기적 (양자역학 수면 명상)",
+      "video_id": "WiorZiO3Ky0",
+      "published_kst": "12/21 05:34",
+      "views": 2,
+      "privacy": "public"
+    },
+    {
+      "title": "60조개 세포 당기지 마세요",
+      "video_id": "wS0iDZqTR98",
+      "published_kst": "12/21 05:31",
+      "views": 946,
+      "privacy": "public"
+    },
+    {
+      "title": "온종일 걱정만 하던 남자가 배에 관을 실었을 때 #shorts",
+      "video_id": "mDwI_0i0ObI",
+      "published_kst": "12/20 19:17",
+      "views": 44,
+      "privacy": "public"
     }
   ],
   "bots": {

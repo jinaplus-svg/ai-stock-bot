@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:23:43.830322+09:00",
+  "updated_at": "2026-12-25T05:33:43.651374+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,20 @@
   ],
   "youtube": [
     {
+      "title": "90%의 실패 단 5분의 정렬",
+      "video_id": "qQEf-bfUjdE",
+      "published_kst": "12/25 05:31",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
+      "title": "노력해도 제자리인 이유: 잠재의식의 저항을 푸는 5분 아침 시뮬레이션의 비밀",
+      "video_id": "2giab2tAQ64",
+      "published_kst": "12/25 05:31",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "40년 노동 vs 90초의 만남, 부자가 되는 법 #shorts",
       "video_id": "bVk5IJ49diE",
       "published_kst": "12/24 19:10",
@@ -70,20 +84,6 @@
       "video_id": "v2o22CrH5wU",
       "published_kst": "12/24 04:25",
       "views": 17,
-      "privacy": "public"
-    },
-    {
-      "title": "공짜 돈만 생기면 다 써버리는 사람들의 소름 돋는 뇌 구조",
-      "video_id": "qiwWyWE23wo",
-      "published_kst": "12/22 04:39",
-      "views": 464,
-      "privacy": "public"
-    },
-    {
-      "title": "공짜 돈은 왜 쉽게 쓸까? — 뇌가 돈마다 다른 이름표를 붙이는 '심적 회계'의 함정",
-      "video_id": "x1aEJIa36ao",
-      "published_kst": "12/22 04:38",
-      "views": 5,
       "privacy": "public"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:03:43.947347+09:00",
+  "updated_at": "2026-12-24T19:14:04.480841+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "40년 노동 vs 90초의 만남, 부자가 되는 법 #shorts",
+      "video_id": "bVk5IJ49diE",
+      "published_kst": "12/24 19:10",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "과학자들이 경고하는 가장 끔찍한 우주의 마지막 순간",
       "video_id": "hHsxDCfa-L8",
       "published_kst": "12/24 04:26",
@@ -77,13 +84,6 @@
       "video_id": "x1aEJIa36ao",
       "published_kst": "12/22 04:38",
       "views": 5,
-      "privacy": "public"
-    },
-    {
-      "title": "끌어당기려 애쓰지 마세요: 60조 개 세포가 우주와 공명할 때 일어나는 기적 (양자역학 수면 명상)",
-      "video_id": "WiorZiO3Ky0",
-      "published_kst": "12/21 05:34",
-      "views": 11,
       "privacy": "public"
     }
   ],

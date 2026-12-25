@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:33:45.612515+09:00",
+  "updated_at": "2026-12-26T04:43:56.882328+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,20 @@
   ],
   "youtube": [
     {
+      "title": "우리가 바닥을 뚫고 떨어지지 않는 소름 돋는 이유",
+      "video_id": "HaTSdPzzW3Y",
+      "published_kst": "12/26 04:43",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
+      "title": "우리가 밟고 있는 바닥은 99.999% 빈 공간이다 — 파울리 배타 원리로 이해하는 물질의 실체와 단단함의 역설",
+      "video_id": "zBvIBcdPgZo",
+      "published_kst": "12/26 04:42",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "\"제 자리인데요\" 표 보여준 고3 학생이 버스에서 내린 이유 #shorts",
       "video_id": "EtLSSkUCe8Y",
       "published_kst": "12/25 19:01",
@@ -70,20 +84,6 @@
       "video_id": "2giab2tAQ64",
       "published_kst": "12/25 05:31",
       "views": 21,
-      "privacy": "public"
-    },
-    {
-      "title": "40년 노동 vs 90초의 만남, 부자가 되는 법 #shorts",
-      "video_id": "bVk5IJ49diE",
-      "published_kst": "12/24 19:10",
-      "views": 125,
-      "privacy": "public"
-    },
-    {
-      "title": "과학자들이 경고하는 가장 끔찍한 우주의 마지막 순간",
-      "video_id": "hHsxDCfa-L8",
-      "published_kst": "12/24 04:26",
-      "views": 17,
       "privacy": "public"
     }
   ],

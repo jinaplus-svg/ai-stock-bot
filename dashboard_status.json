@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:23:43.730279+09:00",
+  "updated_at": "2026-12-26T00:33:43.995769+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -55,28 +55,28 @@
       "title": "\"제 자리인데요\" 표 보여준 고3 학생이 버스에서 내린 이유 #shorts",
       "video_id": "EtLSSkUCe8Y",
       "published_kst": "12/25 19:01",
-      "views": 14,
+      "views": 15,
       "privacy": "public"
     },
     {
       "title": "90%의 실패 단 5분의 정렬",
       "video_id": "qQEf-bfUjdE",
       "published_kst": "12/25 05:31",
-      "views": 571,
+      "views": 569,
       "privacy": "public"
     },
     {
       "title": "노력해도 제자리인 이유: 잠재의식의 저항을 푸는 5분 아침 시뮬레이션의 비밀",
       "video_id": "2giab2tAQ64",
       "published_kst": "12/25 05:31",
-      "views": 13,
+      "views": 20,
       "privacy": "public"
     },
     {
       "title": "40년 노동 vs 90초의 만남, 부자가 되는 법 #shorts",
       "video_id": "bVk5IJ49diE",
       "published_kst": "12/24 19:10",
-      "views": 121,
+      "views": 123,
       "privacy": "public"
     },
     {
@@ -105,7 +105,7 @@
       "positions": []
     },
     "binance": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "daily_pnl": 0.0,
       "cumulative_pnl": 12.852799417647088,
       "trade_count_today": 0,

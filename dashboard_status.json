@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T07:03:43.363474+09:00",
+  "updated_at": "2026-12-27T07:13:42.869583+09:00",
   "blogs": [
     {
       "category": "Stock",
       "domain": "brandnew678.blogspot.com",
-      "title": "다트(DART) 임원·주요주주 소유상황보고서로 내부자 매수·매도 신호 읽는 법",
-      "url": "https://brandnew678.blogspot.com/2026/12/dart.html",
-      "published_kst": "12/26 07:03",
-      "published_raw": "2026-12-25T14:03:18-08:00"
+      "title": "글라이드패스(Glide Path) 설계 원리와 TDF ETF 고르는 기준 완벽 정리",
+      "url": "https://brandnew678.blogspot.com/2026/12/glide-path-tdf-etf.html",
+      "published_kst": "12/27 07:03",
+      "published_raw": "2026-12-26T14:03:47-08:00"
     },
     {
       "category": "IT",
@@ -83,7 +83,7 @@
       "title": "90%의 실패 단 5분의 정렬",
       "video_id": "qQEf-bfUjdE",
       "published_kst": "12/25 05:31",
-      "views": 631,
+      "views": 633,
       "privacy": "public"
     }
   ],

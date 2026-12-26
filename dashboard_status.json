@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:53:44.518691+09:00",
+  "updated_at": "2026-12-26T19:03:43.409064+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "스키점프대를 거꾸로 뛰어 올라가면? 400m, 최대 38도 #shorts",
+      "video_id": "F5akrdGGNYA",
+      "published_kst": "12/26 19:00",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "우리가 바닥을 뚫고 떨어지지 않는 소름 돋는 이유",
       "video_id": "HaTSdPzzW3Y",
       "published_kst": "12/26 04:43",
@@ -77,13 +84,6 @@
       "video_id": "qQEf-bfUjdE",
       "published_kst": "12/25 05:31",
       "views": 624,
-      "privacy": "public"
-    },
-    {
-      "title": "노력해도 제자리인 이유: 잠재의식의 저항을 푸는 5분 아침 시뮬레이션의 비밀",
-      "video_id": "2giab2tAQ64",
-      "published_kst": "12/25 05:31",
-      "views": 28,
       "privacy": "public"
     }
   ],

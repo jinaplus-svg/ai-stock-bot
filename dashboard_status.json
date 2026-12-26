@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:23:43.644211+09:00",
+  "updated_at": "2026-12-27T00:33:44.317591+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -62,7 +62,7 @@
       "title": "우리가 바닥을 뚫고 떨어지지 않는 소름 돋는 이유",
       "video_id": "HaTSdPzzW3Y",
       "published_kst": "12/26 04:43",
-      "views": 1029,
+      "views": 1025,
       "privacy": "public"
     },
     {
@@ -105,7 +105,7 @@
       "positions": []
     },
     "binance": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "daily_pnl": 0.0,
       "cumulative_pnl": 12.852799417647088,
       "trade_count_today": 0,

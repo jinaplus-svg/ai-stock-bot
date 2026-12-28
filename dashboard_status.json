@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:03:43.488371+09:00",
+  "updated_at": "2026-12-28T11:13:43.687699+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,7 +52,39 @@
   ],
   "youtube": [
     {
-      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
+      "title": "월급날마다 통장 털리는 진짜 이유 (의지력 문제가 아님)",
+      "video_id": "x5DJeYuaEcA",
+      "published_kst": "12/28 04:25",
+      "views": 925,
+      "privacy": "public"
+    },
+    {
+      "title": "월급날만 되면 쇼핑 앱을 켜는 이유 — 의지력 고갈이 유발하는 보상 소비의 함정",
+      "video_id": "u4-8nD_B0T4",
+      "published_kst": "12/28 04:23",
+      "views": 5,
+      "privacy": "public"
+    },
+    {
+      "title": "금광에서 채굴을 멈춘 청년이 놓친 것 #shorts",
+      "video_id": "0eVT1cGCHQ8",
+      "published_kst": "12/27 19:17",
+      "views": 66,
+      "privacy": "public"
+    },
+    {
+      "title": "스키점프대를 거꾸로 뛰어 올라가면? 400m, 최대 38도 #shorts",
+      "video_id": "F5akrdGGNYA",
+      "published_kst": "12/26 19:00",
+      "views": 1137,
+      "privacy": "public"
+    },
+    {
+      "title": "우리가 바닥을 뚫고 떨어지지 않는 소름 돋는 이유",
+      "video_id": "HaTSdPzzW3Y",
+      "published_kst": "12/26 04:43",
+      "views": 1026,
+      "privacy": "public"
     }
   ],
   "bots": {

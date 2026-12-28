@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:23:43.893898+09:00",
+  "updated_at": "2026-12-29T05:33:43.367658+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -55,6 +55,13 @@
       "title": "복잡한 생각 3초 만에 끄기",
       "video_id": "CDrNsgUzRJI",
       "published_kst": "12/29 05:23",
+      "views": 53,
+      "privacy": "public"
+    },
+    {
+      "title": "복잡한 머릿속을 3초 만에 끄는 법: 흙탕물을 가라앉히는 내면의 과학",
+      "video_id": "U_LMiQr9fCc",
+      "published_kst": "12/29 05:25",
       "views": 0,
       "privacy": "public"
     },
@@ -77,13 +84,6 @@
       "video_id": "u4-8nD_B0T4",
       "published_kst": "12/28 04:23",
       "views": 13,
-      "privacy": "public"
-    },
-    {
-      "title": "금광에서 채굴을 멈춘 청년이 놓친 것 #shorts",
-      "video_id": "0eVT1cGCHQ8",
-      "published_kst": "12/27 19:17",
-      "views": 115,
       "privacy": "public"
     }
   ],

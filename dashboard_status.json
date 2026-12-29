@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:23:43.697166+09:00",
+  "updated_at": "2026-12-30T00:33:43.120446+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -55,7 +55,7 @@
       "title": "국립공원 바위에 새겨진 커플 낙서, 왜 그랬을까? #shorts",
       "video_id": "7R3TtqWc-KA",
       "published_kst": "12/29 19:08",
-      "views": 3,
+      "views": 4,
       "privacy": "public"
     },
     {
@@ -105,7 +105,7 @@
       "positions": []
     },
     "binance": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "daily_pnl": 0.0,
       "cumulative_pnl": 12.852799417647088,
       "trade_count_today": 0,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:03:43.641661+09:00",
+  "updated_at": "2026-12-29T19:13:43.205691+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,17 +52,24 @@
   ],
   "youtube": [
     {
+      "title": "국립공원 바위에 새겨진 커플 낙서, 왜 그랬을까? #shorts",
+      "video_id": "7R3TtqWc-KA",
+      "published_kst": "12/29 19:08",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "복잡한 생각 3초 만에 끄기",
       "video_id": "CDrNsgUzRJI",
       "published_kst": "12/29 05:23",
-      "views": 953,
+      "views": 952,
       "privacy": "public"
     },
     {
       "title": "복잡한 머릿속을 3초 만에 끄는 법: 흙탕물을 가라앉히는 내면의 과학",
       "video_id": "U_LMiQr9fCc",
       "published_kst": "12/29 05:25",
-      "views": 10,
+      "views": 7,
       "privacy": "public"
     },
     {
@@ -77,13 +84,6 @@
       "video_id": "x5DJeYuaEcA",
       "published_kst": "12/28 04:25",
       "views": 930,
-      "privacy": "public"
-    },
-    {
-      "title": "월급날만 되면 쇼핑 앱을 켜는 이유 — 의지력 고갈이 유발하는 보상 소비의 함정",
-      "video_id": "u4-8nD_B0T4",
-      "published_kst": "12/28 04:23",
-      "views": 15,
       "privacy": "public"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:43:43.567288+09:00",
+  "updated_at": "2026-12-29T09:53:43.564377+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,7 +52,39 @@
   ],
   "youtube": [
     {
-      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
+      "title": "복잡한 생각 3초 만에 끄기",
+      "video_id": "CDrNsgUzRJI",
+      "published_kst": "12/29 05:23",
+      "views": 753,
+      "privacy": "public"
+    },
+    {
+      "title": "복잡한 머릿속을 3초 만에 끄는 법: 흙탕물을 가라앉히는 내면의 과학",
+      "video_id": "U_LMiQr9fCc",
+      "published_kst": "12/29 05:25",
+      "views": 4,
+      "privacy": "public"
+    },
+    {
+      "title": "토성 고리의 진짜 두께, 3층 건물 높이입니다 #shorts",
+      "video_id": "OmXqltndtwI",
+      "published_kst": "12/28 19:01",
+      "views": 1150,
+      "privacy": "public"
+    },
+    {
+      "title": "월급날마다 통장 털리는 진짜 이유 (의지력 문제가 아님)",
+      "video_id": "x5DJeYuaEcA",
+      "published_kst": "12/28 04:25",
+      "views": 930,
+      "privacy": "public"
+    },
+    {
+      "title": "월급날만 되면 쇼핑 앱을 켜는 이유 — 의지력 고갈이 유발하는 보상 소비의 함정",
+      "video_id": "u4-8nD_B0T4",
+      "published_kst": "12/28 04:23",
+      "views": 15,
+      "privacy": "public"
     }
   ],
   "bots": {

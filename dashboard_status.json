@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:23:44.502940+09:00",
+  "updated_at": "2026-12-31T00:33:43.711106+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -55,7 +55,7 @@
       "title": "에베레스트를 가장 깊은 바다에 넣으면? 꼭대기까지 사라집니다 #shorts",
       "video_id": "D4Yy2KZy-pM",
       "published_kst": "12/30 19:01",
-      "views": 930,
+      "views": 990,
       "privacy": "public"
     },
     {
@@ -76,7 +76,7 @@
       "title": "국립공원 바위에 새겨진 커플 낙서, 왜 그랬을까? #shorts",
       "video_id": "7R3TtqWc-KA",
       "published_kst": "12/29 19:08",
-      "views": 21,
+      "views": 20,
       "privacy": "public"
     },
     {
@@ -105,7 +105,7 @@
       "positions": []
     },
     "binance": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "daily_pnl": 0.0,
       "cumulative_pnl": 12.852799417647088,
       "trade_count_today": 0,

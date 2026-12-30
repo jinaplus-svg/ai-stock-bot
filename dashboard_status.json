@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:33:44.046124+09:00",
+  "updated_at": "2026-12-31T05:43:43.953284+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "뇌의 주파수를 바꾸면 현실이 재배열됩니다: 11차원 의식과 부를 끌어당기는 4단계 내면 정렬",
+      "video_id": "wKjVylHHG08",
+      "published_kst": "12/31 05:35",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "11차원 신호 뇌가 바뀐다",
       "video_id": "PqImU4GvhQQ",
       "published_kst": "12/31 05:31",
@@ -77,13 +84,6 @@
       "video_id": "exVmZkzYrdI",
       "published_kst": "12/30 04:10",
       "views": 15,
-      "privacy": "public"
-    },
-    {
-      "title": "국립공원 바위에 새겨진 커플 낙서, 왜 그랬을까? #shorts",
-      "video_id": "7R3TtqWc-KA",
-      "published_kst": "12/29 19:08",
-      "views": 24,
       "privacy": "public"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:53:43.476391+09:00",
+  "updated_at": "2026-12-30T21:03:47.953824+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,17 +52,24 @@
   ],
   "youtube": [
     {
+      "title": "에베레스트를 가장 깊은 바다에 넣으면? 꼭대기까지 사라집니다 #shorts",
+      "video_id": "D4Yy2KZy-pM",
+      "published_kst": "12/30 19:01",
+      "views": 745,
+      "privacy": "public"
+    },
+    {
       "title": "주식 폭락할 때 계좌 삭제하는 사람들의 충격적인 심리 (타조 효과)",
       "video_id": "UCWiyIKaV3Q",
       "published_kst": "12/30 04:12",
-      "views": 200,
+      "views": 192,
       "privacy": "public"
     },
     {
       "title": "폭락장에서 계좌를 삭제하고 외면하는 이유: 타조 효과",
       "video_id": "exVmZkzYrdI",
       "published_kst": "12/30 04:10",
-      "views": 15,
+      "views": 13,
       "privacy": "public"
     },
     {
@@ -77,13 +84,6 @@
       "video_id": "CDrNsgUzRJI",
       "published_kst": "12/29 05:23",
       "views": 954,
-      "privacy": "public"
-    },
-    {
-      "title": "복잡한 머릿속을 3초 만에 끄는 법: 흙탕물을 가라앉히는 내면의 과학",
-      "video_id": "U_LMiQr9fCc",
-      "published_kst": "12/29 05:25",
-      "views": 36,
       "privacy": "public"
     }
   ],

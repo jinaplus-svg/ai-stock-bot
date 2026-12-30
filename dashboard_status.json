@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:43:43.601764+09:00",
+  "updated_at": "2026-12-31T02:53:44.120379+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -122,9 +122,9 @@
     }
   },
   "account": {
-    "buying_power": 6769461.0,
+    "buying_power": 6774451.0,
     "stock_value_krw": 0,
-    "total_value_krw": 6769461,
+    "total_value_krw": 6774451,
     "unrealized_pnl_krw": 0
   },
   "threads": {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:53:43.933863+09:00",
+  "updated_at": "2026-12-30T10:03:43.774976+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,39 +52,7 @@
   ],
   "youtube": [
     {
-      "title": "주식 폭락할 때 계좌 삭제하는 사람들의 충격적인 심리 (타조 효과)",
-      "video_id": "UCWiyIKaV3Q",
-      "published_kst": "12/30 04:12",
-      "views": 136,
-      "privacy": "public"
-    },
-    {
-      "title": "폭락장에서 계좌를 삭제하고 외면하는 이유: 타조 효과",
-      "video_id": "exVmZkzYrdI",
-      "published_kst": "12/30 04:10",
-      "views": 0,
-      "privacy": "public"
-    },
-    {
-      "title": "국립공원 바위에 새겨진 커플 낙서, 왜 그랬을까? #shorts",
-      "video_id": "7R3TtqWc-KA",
-      "published_kst": "12/29 19:08",
-      "views": 13,
-      "privacy": "public"
-    },
-    {
-      "title": "복잡한 생각 3초 만에 끄기",
-      "video_id": "CDrNsgUzRJI",
-      "published_kst": "12/29 05:23",
-      "views": 953,
-      "privacy": "public"
-    },
-    {
-      "title": "복잡한 머릿속을 3초 만에 끄는 법: 흙탕물을 가라앉히는 내면의 과학",
-      "video_id": "U_LMiQr9fCc",
-      "published_kst": "12/29 05:25",
-      "views": 31,
-      "privacy": "public"
+      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
     }
   ],
   "bots": {

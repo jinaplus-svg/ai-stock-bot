@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:03:42.846285+09:00",
+  "updated_at": "2027-01-01T19:13:43.315898+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "새해 첫날 공개된 테슬라 로봇 축구 영상의 비밀 #shorts",
+      "video_id": "auR5lND9560",
+      "published_kst": "01/01 19:09",
+      "views": 0,
+      "privacy": "public"
+    },
+    {
       "title": "하루 단 2분의 고요가 10년의 운명을 바꿉니다: 현실을 재설계하는 아침 정렬의 비밀",
       "video_id": "_bESrV741PI",
       "published_kst": "01/01 05:38",
@@ -77,13 +84,6 @@
       "video_id": "wKjVylHHG08",
       "published_kst": "12/31 05:35",
       "views": 29,
-      "privacy": "public"
-    },
-    {
-      "title": "11차원 신호 뇌가 바뀐다",
-      "video_id": "PqImU4GvhQQ",
-      "published_kst": "12/31 05:31",
-      "views": 208,
       "privacy": "public"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:13:44.097534+09:00",
+  "updated_at": "2027-01-01T18:23:44.564871+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -62,14 +62,14 @@
       "title": "단 2분의 고요 인생이 바뀐다",
       "video_id": "jPTk4aYQJjc",
       "published_kst": "01/01 05:35",
-      "views": 403,
+      "views": 398,
       "privacy": "public"
     },
     {
       "title": "시상식에 발판 챙겨온 배우의 유쾌한 대처 #shorts",
       "video_id": "J_2Ej_1MMg0",
       "published_kst": "12/31 19:08",
-      "views": 62,
+      "views": 70,
       "privacy": "public"
     },
     {
@@ -83,7 +83,7 @@
       "title": "11차원 신호 뇌가 바뀐다",
       "video_id": "PqImU4GvhQQ",
       "published_kst": "12/31 05:31",
-      "views": 208,
+      "views": 209,
       "privacy": "public"
     }
   ],

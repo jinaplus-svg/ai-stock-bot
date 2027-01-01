@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:13:48.866382+09:00",
+  "updated_at": "2027-01-01T21:24:03.373577+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,6 +52,13 @@
   ],
   "youtube": [
     {
+      "title": "조종하는 사람 없이 로봇 둘이 축구를 했습니다 | 테슬라 옵티머스 3세대 #shorts",
+      "video_id": "GaVSKVdUijM",
+      "published_kst": "01/01 21:15",
+      "views": 163,
+      "privacy": "public"
+    },
+    {
       "title": "새해 첫날 공개된 테슬라 로봇 축구 영상의 비밀 #shorts",
       "video_id": "auR5lND9560",
       "published_kst": "01/01 19:09",
@@ -77,13 +84,6 @@
       "video_id": "J_2Ej_1MMg0",
       "published_kst": "12/31 19:08",
       "views": 74,
-      "privacy": "public"
-    },
-    {
-      "title": "뇌의 주파수를 바꾸면 현실이 재배열됩니다: 11차원 의식과 부를 끌어당기는 4단계 내면 정렬",
-      "video_id": "wKjVylHHG08",
-      "published_kst": "12/31 05:35",
-      "views": 29,
       "privacy": "public"
     }
   ],

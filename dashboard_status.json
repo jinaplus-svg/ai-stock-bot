@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:23:44.598579+09:00",
+  "updated_at": "2027-01-02T11:33:43.816551+09:00",
   "blogs": [
     {
       "category": "Stock",
@@ -52,7 +52,39 @@
   ],
   "youtube": [
     {
-      "error": "<HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&channelId=UCTv3MH-od8Ny31SLZFGu3QQ&order=date&type=video&maxResults=5&alt=json returned \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\". Details: \"[{'message': \"Quota exceeded for quota metric 'Search Queries' and limit 'Search Queries per day' of service 'youtube.googleapis.com' for consumer 'project_number:490793614020'.\", 'domain': 'global', 'reason': 'rateLimitExceeded'}]\">"
+      "title": "스마트폰 못 끊는 건 당신 탓이 아닙니다 (뇌 리셋하는 법)",
+      "video_id": "ymwq7p2p5zg",
+      "published_kst": "01/02 04:09",
+      "views": 370,
+      "privacy": "public"
+    },
+    {
+      "title": "우리가 스마트폰을 끊지 못하는 진짜 이유 — 도파민 예측 오류와 뇌 리셋법",
+      "video_id": "iFv-SMO_Rk8",
+      "published_kst": "01/02 04:08",
+      "views": 1,
+      "privacy": "public"
+    },
+    {
+      "title": "조종하는 사람 없이 로봇 둘이 축구를 했습니다 | 테슬라 옵티머스 3세대 #shorts",
+      "video_id": "GaVSKVdUijM",
+      "published_kst": "01/01 21:15",
+      "views": 1214,
+      "privacy": "public"
+    },
+    {
+      "title": "새해 첫날 공개된 테슬라 로봇 축구 영상의 비밀 #shorts",
+      "video_id": "auR5lND9560",
+      "published_kst": "01/01 19:09",
+      "views": 193,
+      "privacy": "public"
+    },
+    {
+      "title": "하루 단 2분의 고요가 10년의 운명을 바꿉니다: 현실을 재설계하는 아침 정렬의 비밀",
+      "video_id": "_bESrV741PI",
+      "published_kst": "01/01 05:38",
+      "views": 10,
+      "privacy": "public"
     }
   ],
   "bots": {
